@@ -1,5 +1,9 @@
-![verlaine](https://i.imgur.com/FkrbrjK.jpeg)
+![jammy](https://i.imgur.com/fGtmhSZ.jpeg)
+he just bebe 🥺🥺🥺
 
+<details>
+  <summary>/•᷅‎‎•᷄\੭</summary>
+  
 ive been a shit ton busy w school 🖕
 
 //
@@ -19,3 +23,5 @@ also guys sit w me??? hello??? no talking necessary?????
 ***
 
 i only follow back on ppl who follow on my main ok i can NOT keep up w the ones on this acc
+
+</details>
