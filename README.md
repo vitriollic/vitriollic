@@ -1,3 +1,7 @@
+![introd card](https://i.imgur.com/C14wuMg.png)
+
+***
+
 ![jammy](https://i.imgur.com/fGtmhSZ.jpeg)
 he just bebe 🥺🥺🥺
 
