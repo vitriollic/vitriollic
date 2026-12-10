@@ -1,5 +1,5 @@
 ![introd card](https://i.imgur.com/C14wuMg.png)
-
+ima fix sum later lul
 ***
 
 ![jammy](https://i.imgur.com/fGtmhSZ.jpeg)
