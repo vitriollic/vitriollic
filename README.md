@@ -1,5 +1,4 @@
-![introd card](https://i.imgur.com/C14wuMg.png)
-ima fix sum later lul
+gna redo my intro card cs the one i did was genuine BOOTY CHEEKS
 ***
 
 ![jammy](https://i.imgur.com/fGtmhSZ.jpeg)
