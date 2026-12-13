@@ -7,21 +7,7 @@ he just bebe 🥺🥺🥺
 <details>
   <summary>/•᷅‎‎•᷄\੭</summary>
   
-ive been a shit ton busy w school 🖕
-
-//
-
-in the power of stalking, anything is possible🫰
-
-***
-
-i am horribly allergic to inting first but trust if i sign ur ata i probably dont want it to be the last time im inting w u
-
-***
-
-ok so um i play a lot more on my phone than my pc but ykkkk i still play on pc when i make ponies lmao
-
-also guys sit w me??? hello??? no talking necessary?????
+this part is also under construction
 
 ***
 
