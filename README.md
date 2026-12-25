@@ -11,6 +11,6 @@ this part is also under construction
 
 ***
 
-i only follow back on ppl who follow on my main ok i can NOT keep up w the ones on this acc
+lalala lelele
 
 </details>
