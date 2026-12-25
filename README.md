@@ -1,9 +1,12 @@
 gna redo my intro card cs the one i did was genuine BOOTY CHEEKS
 ***
 
-![jammy](https://i.imgur.com/fGtmhSZ.jpeg)
+<p align=center> 
+  
+  ![jammy](https://i.imgur.com/fGtmhSZ.jpeg)
 he just bebe 🥺🥺🥺
 
+</p>
 <details>
   <summary>/•᷅‎‎•᷄\੭</summary>
   
