@@ -1,6 +1,9 @@
-gna redo my intro card cs the one i did was genuine BOOTY CHEEKS
-***
+<p align=center=>
 
+<details>
+  <summary> ◞‸◟ </summary>
+
+</details>
 <p align=center> 
   
   ![jammy](https://i.imgur.com/fGtmhSZ.jpeg)
